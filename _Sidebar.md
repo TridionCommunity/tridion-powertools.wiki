@@ -1,5 +1,3 @@
-#summary Wiki - Table of Contents (used for the sidebar nav)
-
  * [PowerTools Project Information]
   * *[GetInvolved Get Involved]*
   * About the Project
