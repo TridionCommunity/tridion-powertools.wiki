@@ -3,7 +3,7 @@ In some environments it takes a very long time to browse the active directory or
 
 # GUI Example #
 
-![](https://tridion-2011-power-tools.googlecode.com/svn/wiki/images/AddUser.png)
+![Add User](https://tridion-2011-power-tools.googlecode.com/svn/wiki/images/AddUser.png)
 
 ![https://tridion-2011-power-tools.googlecode.com/svn/wiki/images/AddUser.png](https://tridion-2011-power-tools.googlecode.com/svn/wiki/images/AddUser.png)
 
