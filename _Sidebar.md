@@ -1,47 +1,47 @@
- * [PowerTools Project Information]
-  * *[GetInvolved Get Involved]*
+ * [[PowerTools Project Information|project-information]]
+  * *[[Get Involved|get-involved]]*
   * About the Project
-   * [Volunteers Project Leads]
-   * [Governance Governance]
+   * [[Project Leads|volunteers]]
+   * [Governance]
    * [Logo]
-  * The Tools
-   * Working Tools
-    * AddUser
+ * The Tools
+  * Working Tools
+    * [AddUser]
     * AppDataInspector
     * BatchImageUploader
     * CountItems
     * DragDropUploader
     * ExampleTool
-    * [ItemXML Item XML Viewer]
+    * [Item XML Viewer|item-xml]
     * PagePublisher (WIP)
     * [DuplicateBinaries]
-    * [HelpTool PowerTools Help]
-    * [SchemaDocumentation Schema Documenter]
-    * ItemCommenting
-   * Tools in Development
-    * [ComponentSynchronizer]
-    * [SchemaFieldRemover]
-    * [PowerPreview]
-   * Tool Ideas
-    * [CandidateTools T2009 PT Matrix]
-    * AccessExplorer
-    * AccessPermissionsManager
-    * AccessRightsManager
-    * [CMEPageTypes]
-    * ComponentSynchronizer2
-    * ComponentUnpublisher
-    * MultiItemWhereUsed
-    * PageUnpublisher
-    * PowerPublish
-    * PowerPaste
-    * PublishToChildren
-    * QuickSearchReplace
-    * SchemaTemplateRelationships   
-    * ShowLists
-    * [Overview System Overview]
-    * [XMLFieldRenamer]
-    * [XMLViewerXPathSearcher XML/XPathViewer]   
-  * [ReleaseHistory Releases]
+    * [[PowerTools Help| help-tool ]]
+   * [Schema Documenter | schema-documentation]
+   * ItemCommenting
+  * Tools in Development
+   * [ComponentSynchronizer]
+   * [SchemaFieldRemover]
+   * [PowerPreview]
+  * Tool Ideas
+   * [CandidateTools T2009 PT Matrix]
+   * AccessExplorer
+   * AccessPermissionsManager
+   * AccessRightsManager
+   * [CMEPageTypes]
+   * ComponentSynchronizer2
+   * ComponentUnpublisher
+   * MultiItemWhereUsed
+   * PageUnpublisher
+   * PowerPublish
+   * PowerPaste
+   * PublishToChildren
+   * QuickSearchReplace
+   * SchemaTemplateRelationships   
+   * ShowLists
+   * [Overview System Overview]
+   * [XMLFieldRenamer]
+   * [XMLViewerXPathSearcher XML/XPathViewer]   
+ * [ReleaseHistory Releases]
  * For Developers
   * [News Latest News]
   * [Tasks What needs doing?]
