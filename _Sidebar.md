@@ -16,7 +16,7 @@
       * PagePublisher (WIP)
       * [DuplicateBinaries]
       * [[PowerTools Help| help-tool ]]
-      * [Schema Documenter | schema-documentation]
+      * [[Schema Documenter | schema-documentation]]
       * ItemCommenting
     * Tools in Development
       * [ComponentSynchronizer]
